@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://vov.jp/vov_posts.html">
 <link rel="icon" type="image/svg+xml" href="vov_assets/favicon.svg">
+<link rel="apple-touch-icon" href="vov_assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +32,9 @@ html{scroll-behavior:smooth}
 /* メニューから見出しへ飛んだとき、上に固定したメニューの下に隠れないようにする */
 section[id]{scroll-margin-top:24px}
 .s-eye-t[id],.access-box[id],.mcal[id],.event-banner[id]{scroll-margin-top:130px}
+/* 見出しと中央寄せの文で、最後の1、2文字だけが次の行に落ちないようにする */
+h1,h2,h3,.cta-sec p,.join-hd p,.ph-sub,.fee-desc{text-wrap:balance;word-break:auto-phrase}
+.nb{white-space:nowrap}
 body{background:var(--bg);color:var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.9}
 .topbar{background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:8px 48px}
 .topbar-t{font-size:11.5px;color:rgba(251,249,245,.55);letter-spacing:.08em}
@@ -212,7 +216,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
     </div>
     <!-- 一覧と記事は vov_assets/vov-data.js の posts から描く。記事は vov_posts.html#（id） -->
     <div id="posts-list">
-      <div class="posts-g" id="posts-g"></div>
+      <div class="posts-g" id="posts-g"><!--pre--><a class="post" href="vov_posts.html#qjyeu1giqp"><div class="post-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/b21d67aaed33428ca4c28477f53b678c/IMG_5478.JPG?w=1600&amp;q=80" alt="ラニーラッカー 75TH BIRTHDAY CONCERT" loading="lazy" decoding="async"></div><div class="post-body"><span class="post-date">2026.08.29</span><h3 class="post-title">ラニーラッカー 75TH BIRTHDAY CONCERT</h3><p class="post-ex">VOVの創設者、ラニーラッカー氏のBirthday Live！東京新大久保の大きな教会に、全国からたくさんのクワイアとお客さんが集まりました。VOVもラニーさんとの思い出と感謝を思い巡らせながら、この空間を楽しみお祝いしました。75歳とは思えないエネルギーが心からも身体からも溢れるラニーさん。日本にゴスペルを広めてくださって、私たちに集まって歌う楽しさを教えてくださってありがとうございます！全国にはラニーさんの子どもクワイア&amp;孫クワイアがたくさん。ラニーさんの祝福を祈りつつ、また次VOVリハでもお会いできる機会を楽しみにしています。</p></div></a><a class="post" href="vov_posts.html#32mxptawqtjr"><div class="post-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/ab35162b751146289939b9415f6f9b46/DSC_8223.jpg?w=1600&amp;q=80" alt="兼松弘子Birthday Live" loading="lazy" decoding="async"></div><div class="post-body"><span class="post-date">2026.05.30</span><h3 class="post-title">兼松弘子Birthday Live</h3><p class="post-ex">私たちVOVが愛するチーフディレクター兼松弘子のBirthday Liveがあり、VOVも協賛クワイアとして参加しました！たくさんのゴスペル仲間とお客様と共に、楽しい企画盛りだくさんでお祝いしました。スペシャルゲストはVOVの創設者ラニーラッカー氏と、メッセンジャーのアーサーホーランド氏という豪華なレジェンドおふたりと、長年VOVで弘子さんと共に歩んできたM4U,Loveflowの二組。上げればキリがないほど弘子さんにゆかりのある方々が大勢集まりました。弘子さんはゴスペルはもちろん、様々な曲を歌う姿で会場を魅了！皆で弘子さんの歩みのこれまでを神様に感謝し、これからますますの祝福を祈る、特別な時間となりました。</p></div></a><!--/pre--></div>
       <p class="posts-more-wrap"><button type="button" class="posts-more" id="posts-more" hidden>もっと見る</button></p>
     </div>
     <article id="post-article" class="art" hidden></article>
@@ -221,7 +225,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
 
 <div class="cta-sec">
   <h2>一緒に<em>歌いませんか？</em></h2>
-  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで来てください。</p>
+  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで<span class="nb">来てください。</span></p>
   <a href="vov_contact.html" class="btn-fill">体験を申し込む</a>
 </div>
 <footer>
@@ -301,7 +305,8 @@ document.querySelectorAll('a').forEach(a=>{a.addEventListener('click',e=>{
   const dot = s => String(s || '').replace(/-/g, '.');
   const g = document.getElementById('posts-g'), more = document.getElementById('posts-more');
   const list = document.getElementById('posts-list'), head = document.getElementById('posts-head'), art = document.getElementById('post-article');
-  let shown = 0;
+  let shown = 0; const listTitle = document.title;
+  g.innerHTML = '';   // 検索エンジンと AI のために先に入れてある一覧（書き出しのときに入る）を、ここで並べ直す
   function card(it){
     return '<a class="post" href="vov_posts.html#' + encodeURIComponent(it.id) + '">'
       + '<div class="post-img">' + (it.image ? '<img src="' + esc(it.image) + '" alt="' + esc(it.title) + '" loading="lazy" decoding="async">' : '') + '</div>'
@@ -331,7 +336,7 @@ document.querySelectorAll('a').forEach(a=>{a.addEventListener('click',e=>{
     const id = decodeURIComponent(location.hash.slice(1));
     if (id && article(id)) { list.hidden = head.hidden = true; art.hidden = false; window.scrollTo(0, 0); }
     else {
-      art.hidden = true; list.hidden = head.hidden = false; document.title = '活動レポート | Voices of Vision';
+      art.hidden = true; list.hidden = head.hidden = false; document.title = listTitle;
       if (!shown) { if (items.length) showMore(); else g.outerHTML = '<p class="s-body">活動レポートは準備中です。</p>'; }
     }
   }

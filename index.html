@@ -15,9 +15,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://vov.jp/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Voices of Vision","alternateName":["VOV","名古屋のゴスペルクワイア VOV"],"url":"https://vov.jp/","inLanguage":"ja"},{"@type":"MusicGroup","name":"Voices of Vision","alternateName":"VOV","genre":"Gospel","foundingDate":"1999","url":"https://vov.jp/","image":"https://vov.jp/vov_assets/top1-01.jpg","description":"名古屋のゴスペルクワイア Voices of Vision（VOV）。1999年創設。オーディションなし・楽譜なしで、初心者も歓迎。","location":{"@type":"Place","name":"在日大韓基督教会 名古屋教会 7F","address":{"@type":"PostalAddress","postalCode":"450-0002","addressCountry":"JP","addressRegion":"愛知県","addressLocality":"名古屋市中村区","streetAddress":"名駅2-39-11"}},"sameAs":["https://www.youtube.com/@voicesofvisionofficial442","https://www.facebook.com/Voices.of.Vision/"]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Voices of Vision","alternateName":["VOV","名古屋のゴスペルクワイア VOV"],"url":"https://vov.jp/","inLanguage":"ja","@id":"https://vov.jp/#website","publisher":{"@id":"https://vov.jp/#vov"}},{"@type":"MusicGroup","name":"Voices of Vision","alternateName":"VOV","genre":["Gospel","ゴスペル"],"foundingDate":"1999","url":"https://vov.jp/","image":"https://vov.jp/vov_assets/top1-01.jpg","description":"名古屋のゴスペルクワイア Voices of Vision（VOV）。1999年創設。オーディションなし・楽譜なしで、初心者も歓迎。","location":[{"@type":"Place","name":"在日大韓基督教会 名古屋教会 7F","address":{"@type":"PostalAddress","postalCode":"450-0002","addressCountry":"JP","addressRegion":"愛知県","addressLocality":"名古屋市中村区","streetAddress":"名駅2-39-11"}},{"@type":"Place","name":"金山クリスチャンセンター 1F","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"愛知県","addressLocality":"名古屋市中区","streetAddress":"金山2-1-3"}}],"sameAs":["https://www.youtube.com/@voicesofvisionofficial442","https://www.facebook.com/Voices.of.Vision/"],"@id":"https://vov.jp/#vov","founder":{"@type":"Person","name":"ラニー・ラッカー","alternateName":"Ronnie Rucker"},"member":[{"@type":"OrganizationRole","roleName":"チーフディレクター・代表","member":{"@type":"Person","name":"兼松 弘子","alternateName":"Hiroco Kanematsu"}},{"@type":"OrganizationRole","roleName":"ディレクター・ピアニスト","member":{"@type":"Person","name":"米田 香","alternateName":"Kaori Yoneda"}},{"@type":"OrganizationRole","roleName":"ピアニスト・ミュージックリーダー","member":{"@type":"Person","name":"江崎 理子","alternateName":"Riko Ezaki"}},{"@type":"OrganizationRole","roleName":"ピアニスト","member":{"@type":"Person","name":"佐藤 美香","alternateName":"Mika Sato"}}],"areaServed":{"@type":"City","name":"名古屋市"},"email":"gospel@vov-jp.com","subjectOf":[{"@type":"WebPage","name":"入会案内","url":"https://vov.jp/vov_join.html"},{"@type":"WebPage","name":"活動・スケジュール","url":"https://vov.jp/vov_schedule.html"}]}]}
 </script>
 <link rel="icon" type="image/svg+xml" href="vov_assets/favicon.svg">
+<link rel="apple-touch-icon" href="vov_assets/apple-touch-icon.png">
 <link rel="preload" as="image" href="vov_assets/top1-01.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +36,9 @@ html{scroll-behavior:smooth}
 /* メニューから見出しへ飛んだとき、上に固定したメニューの下に隠れないようにする */
 section[id]{scroll-margin-top:24px}
 .s-eye-t[id],.access-box[id],.mcal[id],.event-banner[id]{scroll-margin-top:130px}
+/* 見出しと中央寄せの文で、最後の1、2文字だけが次の行に落ちないようにする */
+h1,h2,h3,.cta-sec p,.join-hd p,.ph-sub,.fee-desc{text-wrap:balance;word-break:auto-phrase}
+.nb{white-space:nowrap}
 body{
   background:var(--bg);color:var(--ink);
   font-family:'Noto Sans JP',sans-serif;font-weight:400;
@@ -670,7 +674,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
       <a href="vov_news.html" class="btn-line info-all-pc">お知らせをすべて見る →</a>
     </div>
     <!-- 中身は vov_assets/vov-data.js（microCMS から自動）と info.js。この1週間のお知らせ→これからのもの（日付の近い順）→前のお知らせ の順に最大4件 -->
-    <div class="info-list rv" id="info-list"></div>
+    <div class="info-list rv" id="info-list"><!--pre--><a class="info-card has-img" href="vov_news.html#j8x4evcvo"><div class="info-ph has-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/e0f786316be24bac9f9687352dad3432/VOV%20Christmas%20Night%20%E6%9C%AC%E3%83%81%E3%83%A9%E3%82%B7.png?w=1600&amp;q=80" alt="VOV Presents [Christmas Night] キャンドルサービス＆ゴスペルコンサート / 入場無料（任意献金。クリスマスイブを教会で、ゴスペルで!!  みなさまのお越しをお待ちしています。" loading="lazy" decoding="async"></div><div class="info-body"><div class="info-meta"><span class="info-tag">イベント</span><span class="info-date">2026.12.24（木）</span></div><h3 class="info-title">VOV Presents [Christmas Night] キャンドルサービス＆ゴスペルコンサート / 入場無料（任意献金。クリスマスイブを教会で、ゴスペルで!!  みなさまのお越しをお待ちしています。</h3><p class="info-when">19:00-　在日大韓基督教会　名古屋教会　7F</p><p class="info-text">19:00 キャンドルサービス　19:40-20:40　ゴスペルコンサート　　前後で Tea&amp;Talk (ロビーでお過ごしいただけます。)</p></div></a><a class="info-card has-img" href="vov_news.html#w1gmtuuovr"><div class="info-ph has-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/811aad647f4241fb830312ebb94e92af/Gemini_Generated_Image_37mcx537mcx537mc.jpeg?w=1600&amp;q=80" alt="2027VOV新年会（VOVメンバー限定）" loading="lazy" decoding="async"></div><div class="info-body"><div class="info-meta"><span class="info-tag notice">お知らせ</span><span class="info-date">2027.01.30（土）</span></div><h3 class="info-title">2027VOV新年会（VOVメンバー限定）</h3><p class="info-text">VOVメンバー多数の参加と余興のエントリーをお待ちしています♪※VOVメンバー向イベントです。一般参加はできません。</p><p class="info-text">VOV恒例の新年会を計画しているサポートチームです。今回は余興で盛り上げようと思います。VOVメンバー多数の参加と余興のエントリーをお待ちしています♪※メンバー家族参加も歓迎。詳しくはVoiceLine（メンバー向け新聞）やサークルスクエアでご確認ください。</p></div></a><!--/pre--></div>
     <p class="info-all-sp"><a href="vov_news.html" class="btn-line">お知らせをすべて見る →</a></p>
   </div>
 </section>
@@ -782,7 +786,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
           <div class="s-eye-bar"></div>
           <span class="s-eye-t">Gallery</span>
         </div>
-        <h2>活動の<em>記録</em>とコンサート</h2>
+        <h2>活動の<em>記録</em>と<span class="nb">コンサート</span></h2>
       </div>
       <a href="vov_gallery.html" class="btn-line">すべて見る →</a>
     </div>
@@ -836,7 +840,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
       <a href="vov_posts.html" class="btn-line">すべての投稿を見る →</a>
     </div>
     <!-- 新しい3件：vov_assets/vov-data.js の posts から。押すと記事ページへ -->
-    <div class="posts-g rv" id="top-posts"></div>
+    <div class="posts-g rv" id="top-posts"><!--pre--><a class="post" href="vov_posts.html#qjyeu1giqp"><div class="post-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/b21d67aaed33428ca4c28477f53b678c/IMG_5478.JPG?w=1600&amp;q=80" alt="ラニーラッカー 75TH BIRTHDAY CONCERT" loading="lazy" decoding="async"></div><div class="post-body"><span class="post-date">2026.08.29</span><h3 class="post-title">ラニーラッカー 75TH BIRTHDAY CONCERT</h3><p class="post-ex">VOVの創設者、ラニーラッカー氏のBirthday Live！東京新大久保の大きな教会に、全国からたくさんのクワイアとお客さんが集まりました。VOVもラニーさんとの思い出と感謝を思い巡らせながら、この空間を楽しみお祝いしました。75歳とは思えないエネルギーが心からも身体からも溢れるラニーさん。日本にゴスペルを広めてくださって、私たちに集まって歌う楽しさを教えてくださってありがとうございます！全国にはラニーさんの子どもクワイア&amp;孫クワイアがたくさん。ラニーさんの祝福を祈りつつ、また次VOVリハでもお会いできる機会を楽しみにしています。</p></div></a><a class="post" href="vov_posts.html#32mxptawqtjr"><div class="post-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/ab35162b751146289939b9415f6f9b46/DSC_8223.jpg?w=1600&amp;q=80" alt="兼松弘子Birthday Live" loading="lazy" decoding="async"></div><div class="post-body"><span class="post-date">2026.05.30</span><h3 class="post-title">兼松弘子Birthday Live</h3><p class="post-ex">私たちVOVが愛するチーフディレクター兼松弘子のBirthday Liveがあり、VOVも協賛クワイアとして参加しました！たくさんのゴスペル仲間とお客様と共に、楽しい企画盛りだくさんでお祝いしました。スペシャルゲストはVOVの創設者ラニーラッカー氏と、メッセンジャーのアーサーホーランド氏という豪華なレジェンドおふたりと、長年VOVで弘子さんと共に歩んできたM4U,Loveflowの二組。上げればキリがないほど弘子さんにゆかりのある方々が大勢集まりました。弘子さんはゴスペルはもちろん、様々な曲を歌う姿で会場を魅了！皆で弘子さんの歩みのこれまでを神様に感謝し、これからますますの祝福を祈る、特別な時間となりました。</p></div></a><!--/pre--></div>
   </div>
 </section>
 
@@ -888,7 +892,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
         <div class="s-eye-bar"></div>
       </div>
       <h2>一緒に<em>歌いませんか？</em></h2>
-      <p class="s-body" style="max-width:520px;margin:0 auto">オーディションも楽譜も必要ありません。<br>まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで来てください。</p>
+      <p class="s-body" style="max-width:520px;margin:0 auto">オーディションも楽譜も必要ありません。<br>まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで<span class="nb">来てください。</span></p>
       <div class="join-cta"><a href="vov_join.html" class="btn-fill">入会案内</a></div>
     </div>
   </div>

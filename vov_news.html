@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://vov.jp/vov_news.html">
 <link rel="icon" type="image/svg+xml" href="vov_assets/favicon.svg">
+<link rel="apple-touch-icon" href="vov_assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +32,9 @@ html{scroll-behavior:smooth}
 /* メニューから見出しへ飛んだとき、上に固定したメニューの下に隠れないようにする */
 section[id]{scroll-margin-top:24px}
 .s-eye-t[id],.access-box[id],.mcal[id],.event-banner[id]{scroll-margin-top:130px}
+/* 見出しと中央寄せの文で、最後の1、2文字だけが次の行に落ちないようにする */
+h1,h2,h3,.cta-sec p,.join-hd p,.ph-sub,.fee-desc{text-wrap:balance;word-break:auto-phrase}
+.nb{white-space:nowrap}
 body{background:var(--bg);color:var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.9}
 .topbar{background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:8px 48px}
 .topbar-t{font-size:11.5px;color:rgba(251,249,245,.55);letter-spacing:.08em}
@@ -243,7 +247,7 @@ a.info-card:hover .info-more{text-decoration:underline;text-underline-offset:4px
     <div id="news-list">
       <div class="s-eye"><div class="s-eye-bar"></div><span class="s-eye-t">Information</span></div>
       <h2>お知らせ・イベント<em>一覧</em></h2>
-      <div class="news-list" id="news-items"></div>
+      <div class="news-list" id="news-items"><!--pre--><a class="info-card has-img" href="vov_news.html#j8x4evcvo"><div class="info-ph has-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/e0f786316be24bac9f9687352dad3432/VOV%20Christmas%20Night%20%E6%9C%AC%E3%83%81%E3%83%A9%E3%82%B7.png?w=1600&amp;q=80" alt="VOV Presents [Christmas Night] キャンドルサービス＆ゴスペルコンサート / 入場無料（任意献金。クリスマスイブを教会で、ゴスペルで!!  みなさまのお越しをお待ちしています。" loading="lazy" decoding="async"></div><div class="info-body"><div class="info-meta"><span class="info-tag">イベント</span><span class="info-date">2026.12.24（木）</span></div><h3 class="info-title">VOV Presents [Christmas Night] キャンドルサービス＆ゴスペルコンサート / 入場無料（任意献金。クリスマスイブを教会で、ゴスペルで!!  みなさまのお越しをお待ちしています。</h3><p class="info-when">19:00-　在日大韓基督教会　名古屋教会　7F</p><p class="info-text">19:00 キャンドルサービス　19:40-20:40　ゴスペルコンサート　　前後で Tea&amp;Talk (ロビーでお過ごしいただけます。)</p></div></a><a class="info-card has-img" href="vov_news.html#w1gmtuuovr"><div class="info-ph has-img"><img src="https://images.microcms-assets.io/assets/6aa16fe09047494d828a800283489b5b/811aad647f4241fb830312ebb94e92af/Gemini_Generated_Image_37mcx537mcx537mc.jpeg?w=1600&amp;q=80" alt="2027VOV新年会（VOVメンバー限定）" loading="lazy" decoding="async"></div><div class="info-body"><div class="info-meta"><span class="info-tag notice">お知らせ</span><span class="info-date">2027.01.30（土）</span></div><h3 class="info-title">2027VOV新年会（VOVメンバー限定）</h3><p class="info-text">VOVメンバー多数の参加と余興のエントリーをお待ちしています♪※VOVメンバー向イベントです。一般参加はできません。</p><p class="info-text">VOV恒例の新年会を計画しているサポートチームです。今回は余興で盛り上げようと思います。VOVメンバー多数の参加と余興のエントリーをお待ちしています♪※メンバー家族参加も歓迎。詳しくはVoiceLine（メンバー向け新聞）やサークルスクエアでご確認ください。</p></div></a><!--/pre--></div>
     </div>
     <article id="news-article" class="art" hidden></article>
   </div>
@@ -251,7 +255,7 @@ a.info-card:hover .info-more{text-decoration:underline;text-underline-offset:4px
 
 <div class="cta-sec">
   <h2>一緒に<em>歌いませんか？</em></h2>
-  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで来てください。</p>
+  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで<span class="nb">来てください。</span></p>
   <a href="vov_contact.html" class="btn-fill">体験を申し込む</a>
 </div>
 <footer>

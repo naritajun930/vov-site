@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://vov.jp/vov_join.html">
 <link rel="icon" type="image/svg+xml" href="vov_assets/favicon.svg">
+<link rel="apple-touch-icon" href="vov_assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +32,9 @@ html{scroll-behavior:smooth}
 /* メニューから見出しへ飛んだとき、上に固定したメニューの下に隠れないようにする */
 section[id]{scroll-margin-top:24px}
 .s-eye-t[id],.access-box[id],.mcal[id],.event-banner[id]{scroll-margin-top:130px}
+/* 見出しと中央寄せの文で、最後の1、2文字だけが次の行に落ちないようにする */
+h1,h2,h3,.cta-sec p,.join-hd p,.ph-sub,.fee-desc{text-wrap:balance;word-break:auto-phrase}
+.nb{white-space:nowrap}
 body{background:var(--bg);color:var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.9}
 .topbar{background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:8px 48px}
 .topbar-t{font-size:11.5px;color:rgba(251,249,245,.55);letter-spacing:.08em}
@@ -153,6 +157,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
 @media(min-width:1021px) and (max-width:1240px){nav{padding-left:28px;padding-right:28px}nav ul{gap:17px}.nav-cta{padding:10px 16px!important;letter-spacing:.04em!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Voices of Vision", "item": "https://vov.jp/"}, {"@type": "ListItem", "position": 2, "name": "入会案内", "item": "https://vov.jp/vov_join.html"}]}</script>
+<script type="application/ld+json" id="ld-faq">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "オーディションはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。歌が好きならOKです。"}}, {"@type": "Question", "name": "楽譜が読めませんが大丈夫？", "acceptedAnswer": {"@type": "Answer", "text": "大丈夫です。楽譜は使わず、音を聴いて覚えます。"}}, {"@type": "Question", "name": "キリスト教徒でないとダメ？", "acceptedAnswer": {"@type": "Answer", "text": "信仰の強制はありません。現在メンバーのうちクリスチャンは約2〜3割。歌が好きな方なら、どなたでも歓迎します。"}}, {"@type": "Question", "name": "年齢制限はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "小学生以上からOKです。"}}, {"@type": "Question", "name": "会費はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "月会費制です。一般会員は月額4,000円で、どのリハーサルにも参加できます。"}}, {"@type": "Question", "name": "昔メンバーでした。復帰できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。OB・OGのみなさんの復帰をお待ちしています。"}}]}</script>
 </head>
 <body>
 <div class="topbar">
@@ -229,7 +234,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
 
 <div class="cta-sec">
   <h2>一緒に<em>歌いませんか？</em></h2>
-  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで来てください。</p>
+  <p>オーディションも楽譜も必要ありません。まずは一度、リハーサルを見に来てください。<br>見学は無料、何回でも納得がいくまで<span class="nb">来てください。</span></p>
   <a href="vov_contact.html" class="btn-fill">体験を申し込む</a>
 </div>
 <footer>
