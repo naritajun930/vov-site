@@ -28,6 +28,9 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+/* メニューから見出しへ飛んだとき、上に固定したメニューの下に隠れないようにする */
+section[id]{scroll-margin-top:24px}
+.s-eye-t[id],.access-box[id],.mcal[id],.event-banner[id]{scroll-margin-top:130px}
 body{background:var(--bg);color:var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.9}
 .topbar{background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:8px 48px}
 .topbar-t{font-size:11.5px;color:rgba(251,249,245,.55);letter-spacing:.08em}
@@ -166,6 +169,7 @@ footer{background:var(--ink);padding:64px 48px 30px;border-top:4px solid var(--g
 /* メニュー項目が増えたので、1021〜1240px は間隔を詰めて1行に収め、1020px 以下はハンバーガーにする */
 @media(min-width:1021px) and (max-width:1240px){nav{padding-left:28px;padding-right:28px}nav ul{gap:17px}.nav-cta{padding:10px 16px!important;letter-spacing:.04em!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Voices of Vision", "item": "https://vov.jp/"}, {"@type": "ListItem", "position": 2, "name": "活動レポート", "item": "https://vov.jp/vov_posts.html"}]}</script>
 </head>
 <body>
 <div class="topbar">
